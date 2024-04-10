@@ -2,6 +2,8 @@ import frontmatter
 import requests
 
 
+import utils.transport
+import utils.session
 #Print frontmatter content
 data = frontmatter.load('test_article.md')
 
