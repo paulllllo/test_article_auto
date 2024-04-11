@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 with open('test_copy', 'r') as f:
     str = f.read()
 
